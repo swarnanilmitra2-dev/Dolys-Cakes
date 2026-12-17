@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dolys Cakes | Artisan Bakery</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">
+      <img id="site-logo" src="" alt="Logo" />
+      <span id="site-brand-name">Dolys Cakes</span>
+    </div>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#menu">Cakes</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="/admin.html" class="admin-link">Admin</a>
+    </nav>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="hero-slider">
+      <img id="hero-img-1" class="slide active" src="" alt="Banner 1" />
+      <img id="hero-img-2" class="slide" src="" alt="Banner 2" />
+    </div>
+    <div class="hero-overlay">
+      <h1 id="hero-title">Handcrafted Celebration Cakes</h1>
+      <p id="hero-subtitle">Freshly baked to order with premium ingredients.</p>
+      <a href="#menu" class="btn-primary">Explore Cakes</a>
+    </div>
+  </section>
+
+  <section id="menu" class="section">
+    <h2>Our Signature Cakes</h2>
+    <p class="subtitle">Hover or click to view both angles of every cake.</p>
+    <div id="cake-grid" class="cake-grid"></div>
+  </section>
+
+  <section id="about" class="section about-section">
+    <div class="about-img-wrap">
+      <img id="about-img" src="" alt="About Dolys Cakes" />
+    </div>
+    <div class="about-content">
+      <h2>About Us</h2>
+      <p id="about-text"></p>
+    </div>
+  </section>
+
+  <footer id="contact" class="footer">
+    <h2>Contact & Orders</h2>
+    <div class="contact-grid">
+      <p><strong>Phone:</strong> <span id="contact-phone"></span></p>
+      <p><strong>Email:</strong> <span id="contact-email"></span></p>
+      <p><strong>Address:</strong> <span id="contact-address"></span></p>
+      <p><strong>Hours:</strong> <span id="contact-hours"></span></p>
+    </div>
+    <div class="socials">
+      <a id="link-instagram" href="#" target="_blank">Instagram</a>
+      <a id="link-whatsapp" href="#" target="_blank">WhatsApp</a>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

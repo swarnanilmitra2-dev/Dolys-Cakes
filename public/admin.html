@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dolys Cakes | Admin Panel</title>
+  <link rel="stylesheet" href="/css/admin.css" />
+</head>
+<body>
+  <!-- LOGIN VIEW -->
+  <div id="login-view" class="login-container">
+    <form id="login-form" class="card">
+      <h2>Dolys Cakes Admin</h2>
+      <p class="muted">Default: <code>admin</code> / <code>dolys123</code></p>
+      <input type="text" id="login-username" placeholder="Username" required />
+      <input type="password" id="login-password" placeholder="Password" required />
+      <button type="submit">Login</button>
+      <p id="login-error" class="error"></p>
+    </form>
+  </div>
+
+  <!-- DASHBOARD VIEW -->
+  <div id="dashboard-view" class="dashboard hidden">
+    <header class="dash-header">
+      <h1>Dolys Cakes — Admin Control</h1>
+      <div>
+        <a href="/" target="_blank" class="btn-secondary">View Website</a>
+        <button id="logout-btn" class="btn-danger">Logout</button>
+      </div>
+    </header>
+
+    <div class="grid-2">
+      <!-- ADD CAKE (2 IMAGES) -->
+      <section class="card">
+        <h3>Add New Cake (2 Images Required)</h3>
+        <form id="cake-form">
+          <input type="text" name="name" placeholder="Cake Name (e.g. Belgian Truffle)" required />
+          <input type="text" name="category" placeholder="Category (e.g. Birthday, Wedding)" required />
+          <input type="text" name="price" placeholder="Price (e.g. ₹850)" required />
+          <textarea name="description" placeholder="Short description" required></textarea>
+          <label>Image 1 (Primary):</label>
+          <input type="file" name="image1" accept="image/*" required />
+          <label>Image 2 (Secondary / Hover Angle):</label>
+          <input type="file" name="image2" accept="image/*" required />
+          <button type="submit">Upload Cake</button>
+        </form>
+      </section>
+
+      <!-- SITE DETAILS & CONTACT -->
+      <section class="card">
+        <h3>Edit Site & Contact Details</h3>
+        <form id="settings-form">
+          <input type="text" name="brand_name" placeholder="Website Name" />
+          <input type="text" name="hero_title" placeholder="Hero Title" />
+          <input type="text" name="hero_subtitle" placeholder="Hero Subtitle" />
+          <input type="text" name="phone" placeholder="Phone Number" />
+          <input type="email" name="email" placeholder="Email Address" />
+          <input type="text" name="address" placeholder="Shop Address" />
+          <input type="text" name="hours" placeholder="Opening Hours" />
+          <input type="text" name="instagram" placeholder="Instagram URL" />
+          <input type="text" name="whatsapp" placeholder="WhatsApp URL" />
+          <textarea name="about_text" placeholder="About Us Text"></textarea>
+          <button type="submit">Save Details</button>
+        </form>
+      </section>
+    </div>
+
+    <!-- EDIT EVERY WEBSITE PHOTO -->
+    <section class="card">
+      <h3>Edit Website Photos</h3>
+      <div class="photo-grid">
+        <form class="photo-form" data-key="logo_img">
+          <label>Logo Image</label>
+          <input type="file" name="photo" accept="image/*" required />
+          <button type="submit">Update Logo</button>
+        </form>
+        <form class="photo-form" data-key="hero_banner_1">
+          <label>Hero Banner 1</label>
+          <input type="file" name="photo" accept="image/*" required />
+          <button type="submit">Update Banner 1</button>
+        </form>
+        <form class="photo-form" data-key="hero_banner_2">
+          <label>Hero Banner 2</label>
+          <input type="file" name="photo" accept="image/*" required />
+          <button type="submit">Update Banner 2</button>
+        </form>
+        <form class="photo-form" data-key="about_img">
+          <label>About Section Photo</label>
+          <input type="file" name="photo" accept="image/*" required />
+          <button type="submit">Update About Photo</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- MANAGE EXISTING CAKES -->
+    <section class="card">
+      <h3>Manage Existing Cakes</h3>
+      <div id="admin-cake-list" class="cake-list"></div>
+    </section>
+
+    <!-- CHANGE ADMIN CREDENTIALS -->
+    <section class="card">
+      <h3>Change Admin Username & Password</h3>
+      <form id="cred-form" class="inline-form">
+        <input type="text" id="new-username" placeholder="New Username" required />
+        <input type="password" id="new-password" placeholder="New Password" required />
+        <button type="submit">Update Login</button>
+      </form>
+    </section>
+  </div>
+
+  <script src="/js/admin.js"></script>
+</body>
+</html>

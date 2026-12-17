@@ -1,0 +1,433 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #fff9f5;
+  --bg-soft: #fdf2ee;
+  --surface: #ffffff;
+  --cream: #fcf2dc;
+  --blush: #fce4e6;
+  --pink: #e56f7c;
+  --pink-hover: #d85a68;
+  --cocoa: #3d231b;
+  --cocoa-light: #593529;
+  --muted: #7d635a;
+  --border: #f0dfd8;
+  --radius: 16px;
+  --shadow: 0 10px 28px rgba(61, 35, 27, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--cocoa);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ===== TOP ANNOUNCEMENT BAR ===== */
+body::before {
+  content: 'Free delivery on orders over ₹999  •  Made fresh with love ♥';
+  display: block;
+  background: var(--pink);
+  color: #fff;
+  text-align: center;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.45rem 1rem;
+  letter-spacing: 0.3px;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 6%;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid var(--border);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: var(--cocoa);
+}
+
+.brand img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--pink);
+}
+
+nav {
+  display: flex;
+  gap: 1.6rem;
+  align-items: center;
+}
+
+nav a {
+  color: var(--cocoa);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  transition: color 0.2s ease;
+}
+
+nav a:hover {
+  color: var(--pink);
+}
+
+.admin-link {
+  background: var(--blush);
+  color: var(--pink);
+  border: 1px solid var(--pink);
+  padding: 0.38rem 1rem;
+  border-radius: 999px;
+  transition: all 0.25s ease;
+}
+
+.admin-link:hover {
+  background: var(--pink);
+  color: #fff;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  position: relative;
+  min-height: 76vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 3rem 6%;
+  background: linear-gradient(110deg, #fff5f2 0%, #fde6e4 55%, #f9d8d4 100%);
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(255, 249, 245, 0.92) 0%, rgba(255, 249, 245, 0.65) 45%, rgba(255, 249, 245, 0.1) 100%);
+  z-index: 1;
+}
+
+.hero-slider img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+.hero-slider img.active {
+  opacity: 0.9;
+}
+
+.hero-overlay {
+  position: relative;
+  z-index: 2;
+  max-width: 560px;
+  text-align: left;
+  padding: 1rem 0;
+}
+
+.hero-overlay::before {
+  content: 'Life is short,';
+  display: block;
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.7rem;
+  color: var(--cocoa-light);
+  margin-bottom: 0.2rem;
+}
+
+.hero-overlay h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.5rem, 5vw, 3.8rem);
+  line-height: 1.1;
+  color: var(--cocoa);
+  margin-bottom: 1rem;
+}
+
+.hero-overlay p {
+  color: var(--muted);
+  font-size: 1.05rem;
+  margin-bottom: 1.8rem;
+  max-width: 460px;
+}
+
+.btn-primary {
+  display: inline-block;
+  background: var(--pink);
+  color: #fff;
+  padding: 0.85rem 2rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.86rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  box-shadow: 0 8px 20px rgba(229, 111, 124, 0.35);
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: var(--pink-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(229, 111, 124, 0.45);
+}
+
+/* ===== SECTIONS ===== */
+.section {
+  padding: 4.5rem 6%;
+  text-align: center;
+}
+
+.section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.85rem, 3vw, 2.4rem);
+  color: var(--cocoa);
+  margin-bottom: 0.4rem;
+}
+
+.subtitle {
+  color: var(--muted);
+  margin-bottom: 2.5rem;
+  font-size: 0.96rem;
+}
+
+/* ===== CAKE CARDS (Best Sellers Style) ===== */
+.cake-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+  gap: 1.6rem;
+}
+
+.cake-card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  text-align: left;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cake-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 34px rgba(61, 35, 27, 0.14);
+}
+
+.cake-images {
+  position: relative;
+  height: 230px;
+  overflow: hidden;
+  background: var(--bg-soft);
+}
+
+.cake-images img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.4s ease, transform 0.5s ease;
+}
+
+.cake-images .img-secondary {
+  opacity: 0;
+}
+
+.cake-card:hover .cake-images .img-secondary {
+  opacity: 1;
+  transform: scale(1.04);
+}
+
+.cake-card:hover .cake-images .img-primary {
+  transform: scale(1.04);
+}
+
+.cake-info {
+  padding: 1.2rem;
+}
+
+.cake-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.55rem;
+}
+
+.cake-meta span:first-child {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  font-weight: 700;
+  background: var(--blush);
+  color: var(--pink);
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+}
+
+.cake-meta span:last-child {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--cocoa);
+}
+
+.cake-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.18rem;
+  color: var(--cocoa);
+  margin-bottom: 0.35rem;
+}
+
+.cake-info p {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+/* ===== ABOUT SECTION (Our Story Style) ===== */
+.about-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  text-align: left;
+  background: var(--cream);
+  border-top: 1px solid #f0e3c7;
+  border-bottom: 1px solid #f0e3c7;
+}
+
+.about-img-wrap img {
+  width: 100%;
+  border-radius: 20px;
+  max-height: 400px;
+  object-fit: cover;
+  border: 6px solid #fff;
+  box-shadow: var(--shadow);
+}
+
+.about-content h2 {
+  text-align: left;
+  margin-bottom: 0.8rem;
+}
+
+.about-content p {
+  color: var(--cocoa-light);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+/* ===== FOOTER (Deep Cocoa Style) ===== */
+.footer {
+  background: var(--cocoa);
+  color: #f6ebe6;
+  padding: 4rem 6% 3rem;
+  text-align: center;
+}
+
+.footer h2 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.3rem;
+  color: #fff;
+  margin-bottom: 1.5rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1rem;
+  max-width: 1000px;
+  margin: 0 auto 2rem;
+}
+
+.contact-grid p {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  color: #e8d8d2;
+}
+
+.contact-grid strong {
+  display: block;
+  color: #f7c0c6;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 0.2rem;
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.socials a {
+  background: var(--pink);
+  color: #fff;
+  padding: 0.55rem 1.4rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 700;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.socials a:hover {
+  background: var(--pink-hover);
+  transform: translateY(-2px);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.9rem;
+  }
+  .hero {
+    justify-content: center;
+    text-align: center;
+  }
+  .hero-overlay {
+    text-align: center;
+  }
+  .about-section {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .about-content h2 {
+    text-align: center;
+  }
+}

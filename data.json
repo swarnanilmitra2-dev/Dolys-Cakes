@@ -1,0 +1,27 @@
+{
+  "admins": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "$2a$10$eYpQwhkpLBVeHPz2YOBWnec0nSgQ/Y74Kr/UbEJZRzjrN0mvM7fYK"
+    }
+  ],
+  "site_settings": {
+    "brand_name": "Dolys Cakes",
+    "hero_title": "Handcrafted Celebration Cakes",
+    "hero_subtitle": "Freshly baked to order with premium ingredients and custom designs.",
+    "phone": "+91 98765 43210",
+    "email": "orders@dolyscakes.com",
+    "address": "Guptipara, West Bengal, India",
+    "instagram": "https://instagram.com",
+    "whatsapp": "https://wa.me/919876543210",
+    "hours": "Mon - Sun: 9:00 AM - 9:00 PM",
+    "logo_img": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=200",
+    "hero_banner_1": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1600",
+    "hero_banner_2": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=1600",
+    "about_img": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800",
+    "about_text": "At Dolys Cakes, every sponge is baked fresh daily. From rich Belgian chocolate truffles to delicate floral wedding tiers, we craft edible art for your sweetest moments."
+  },
+  "cakes": [],
+  "nextCakeId": 1
+}

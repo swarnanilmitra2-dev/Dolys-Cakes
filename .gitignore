@@ -1,0 +1,5 @@
+node_modules/
+dolys.db
+.env
+public/uploads/*
+!public/uploads/.gitkeep

@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #fff9f5;
+  --card: #ffffff;
+  --input-bg: #fdf5f2;
+  --pink: #e56f7c;
+  --pink-hover: #d85a68;
+  --cocoa: #3d231b;
+  --muted: #7d635a;
+  --border: #eddcd6;
+  --danger: #d9534f;
+  --radius: 16px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--cocoa);
+  padding: 2rem 5%;
+  min-height: 100vh;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 85vh;
+}
+
+.login-container .card {
+  width: 100%;
+  max-width: 400px;
+  padding: 2.2rem;
+  box-shadow: 0 14px 36px rgba(61, 35, 27, 0.1);
+}
+
+.login-container h2 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.2rem;
+  color: var(--pink);
+  margin-bottom: 0.3rem;
+}
+
+.dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dash-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1.2rem 1.6rem;
+  background: var(--cocoa);
+  color: #fff;
+  border-radius: var(--radius);
+  margin-bottom: 1.6rem;
+}
+
+.dash-header h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2rem;
+  color: #fff;
+}
+
+.card {
+  background: var(--card);
+  padding: 1.6rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  margin-bottom: 1.5rem;
+  box-shadow: 0 8px 24px rgba(61, 35, 27, 0.05);
+}
+
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  color: var(--cocoa);
+  margin-bottom: 1rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.photo-form {
+  background: var(--input-bg);
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin-top: 0.3rem;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.75rem 0.9rem;
+  margin: 0.35rem 0 0.85rem;
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+  color: var(--cocoa);
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 0.92rem;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--pink);
+  box-shadow: 0 0 0 3px rgba(229, 111, 124, 0.16);
+}
+
+button,
+.btn-secondary {
+  background: var(--pink);
+  color: #fff;
+  border: none;
+  padding: 0.68rem 1.3rem;
+  border-radius: 999px;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.86rem;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+button:hover,
+.btn-secondary:hover {
+  background: var(--pink-hover);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background: #fcf2dc;
+  color: var(--cocoa);
+  margin-right: 0.5rem;
+}
+
+.btn-secondary:hover {
+  background: #f6e4bc;
+}
+
+.btn-danger {
+  background: var(--danger);
+  color: #fff;
+}
+
+.cake-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.1rem;
+}
+
+.cake-item {
+  background: var(--input-bg);
+  padding: 0.85rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.cake-item img {
+  width: 100%;
+  height: 135px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 0.7rem;
+}
+
+code {
+  background: #fce4e6;
+  color: var(--pink);
+  padding: 0.12rem 0.42rem;
+  border-radius: 6px;
+}
+
+.error {
+  color: var(--danger);
+  margin-top: 0.6rem;
+  font-size: 0.88rem;
+}
+
+.inline-form {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.inline-form input {
+  flex: 1;
+  min-width: 190px;
+  margin: 0;
+}
